@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "schal_industries",
+  "version": "${version}",
+  "name": "Schal Industries",
+  "description": "A complete company, economy, building, trading and space expansion for Minecraft.",
+  "authors": [
+    "therealschal"
+  ],
+  "contact": {
+    "sources": "https://github.com/therealschal/schal-industries"
+  },
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "de.schal.industries.SchalIndustries"
+    ],
+    "client": [
+      "de.schal.industries.client.SchalIndustriesClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
